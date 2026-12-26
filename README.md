@@ -3,7 +3,7 @@
 <p align="center">
   <i>Computer Engineering Student passionate about</i>  
   <br>
-  📊 <b>Data Analytics</b> | 📈 <b>Business Intelligence</b> | 💻 <b>Backend Development</b>
+  📊 <b>Data Analytics</b> | 📈 <b>Business Intelligence</b> | 🧪 <b>Software Testing</b> | 💻 <b>Backend Development</b>
 </p>
 
 <p align="center">
@@ -24,6 +24,8 @@
 📊 Passionate about Data Analytics and transforming raw data into actionable insights.  
 
 📈 Interested in Business Intelligence and decision-support systems.  
+
+🧪 Interested in Software Testing and Quality Assurance to deliver reliable applications.  
 
 💻 Backend development enthusiast focused on building scalable and efficient systems.  
 
@@ -46,6 +48,14 @@
 - Power BI  
 - Excel  
 - MySQL  
+
+### 🧪 Software Testing & QA
+- Manual Testing  
+- Test Automation with Selenium (Python)  
+- API Testing  
+- Jira  
+- Jenkins  
+- Scrum  
 
 ### 🔧 Tools & Environment
 - Git & GitHub  
@@ -76,7 +86,8 @@
 - 🔥 Strengthening my Backend development skills  
 - 📊 Building real-world Data Analytics projects  
 - 📈 Creating Business Intelligence dashboards  
-- 🎯 Seeking internship opportunities in Data, BI, or Backend Development  
+- 🧪 Improving my software testing and test automation skills  
+- 🎯 Seeking internship opportunities in Data, BI, QA, or Backend Development  
 
 ---
 
