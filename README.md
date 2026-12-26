@@ -24,9 +24,18 @@
 
 ## 👩‍💻 About Me
 
-I am a Computer Engineering student at Université Privée de Fès (UPF), Morocco, specializing in **Data Analytics, Business Intelligence and Artificial Intelligence**.
+<img src="photo.png" align="right" width="220" alt="Fatima-Ezahrae Mekki">
+
+I am a Computer Engineering student at **Université Privée de Fès (UPF)**, Morocco, specializing in **Data Analytics, Business Intelligence and Artificial Intelligence**.
 
 I enjoy building data-driven and AI-powered applications, and I care about their **quality**: well-tested, reliable and maintainable software.
+
+- 🤖 **AI:** LLMs, RAG and intelligent agents
+- 📊 **Data & BI:** dashboards that support decisions
+- 🧪 **QA:** manual and automated testing
+- 📍 **Based in:** Morocco
+
+<br clear="right">
 
 ---
 
